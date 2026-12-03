@@ -1,0 +1,6 @@
+{
+  "name": "RiverGuard AI",
+  "description": "Intelligent River Water Quality Monitoring & Pollution Early-Warning System",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
